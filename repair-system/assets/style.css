@@ -1,0 +1,88 @@
+/* assets/style.css */
+/* 1. Import Font (Kanit) */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap');
+
+/* 2. Define Color Theme */
+:root {
+    --theme-red: #D32F2F;      /* สีแดงหลัก */
+    --theme-dark: #212529;     /* สีเข้ม (Navbar, Text) */
+    --theme-light: #f8f9fa;   /* สีพื้นหลังอ่อน */
+    --theme-white: #ffffff;
+    --theme-success: #198754;
+    --theme-warning: #ffc107;
+    --theme-info: #0dcaf0;
+}
+
+/* 3. Global Styles */
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: var(--theme-light);
+}
+
+/* 4. Custom Components */
+.btn-theme {
+    background-color: var(--theme-red);
+    color: var(--theme-white);
+    border: none;
+    transition: all 0.2s ease-in-out;
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+}
+.btn-theme:hover {
+    background-color: #B71C1C; /* สีแดงเข้มขึ้น */
+    color: var(--theme-white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card-auth {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-theme {
+    background-color: var(--theme-dark) !important;
+}
+
+#map {
+    height: calc(100vh - 56px); /* 56px คือความสูงของ Navbar */
+    width: 100%;
+}
+
+
+#map.leaflet-grab {
+    cursor: default !important;
+}
+
+
+#map.leaflet-dragging {
+    cursor: grabbing !important;
+}
+
+.nav-tabs .nav-link {
+    color: #6c757d;
+    font-weight: 500;
+}
+.nav-tabs .nav-link.active {
+    color: var(--theme-red);
+    border-color: #dee2e6 #dee2e6 var(--theme-red);
+    border-bottom-width: 3px;
+}
+.table thead {
+    background-color: var(--theme-dark);
+    color: var(--theme-white);
+}
+.table tbody tr:hover {
+    background-color: #e9ecef;
+}
+.align-middle {
+    vertical-align: middle;
+}
+
+.admin-img-thumbnail {
+    width: 100px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 5px;
+}
